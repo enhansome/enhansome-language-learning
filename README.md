@@ -30,10 +30,10 @@ A curated list of amazing projects that help you learn languages.
 
 ### Dictionaries
 
-* [ebook-reader-dict](https://github.com/BoboTiG/ebook-reader-dict) ⭐ 1,006 | 🐛 2 | 🌐 Python | 📅 2026-11-29 - 14 monolingual dictionaries extracted from Wiktionary in several languages.
+* [ebook-reader-dict](https://github.com/BoboTiG/ebook-reader-dict) ⭐ 1,008 | 🐛 2 | 🌐 Python | 📅 2026-11-30 - 14 monolingual dictionaries extracted from Wiktionary in several languages.
 * [dictionariez](https://github.com/pnlpal/dictionariez) ⭐ 716 | 🐛 13 | 🌐 JavaScript | 📅 2026-11-02 - A browser extension to look up words on web pages.
 * [Wiktionary-Dictionaries](https://github.com/Vuizur/Wiktionary-Dictionaries) ⭐ 210 | 🐛 12 | 📅 2023-05-19 - Dictionaries extracted from the English Wiktionary, supporting 300+ languages with definitions in English.
-* [wikdict-gen](https://github.com/karlb/wikdict-gen) ⭐ 66 | 🐛 5 | 🌐 Python | 📅 2026-11-26 - For 20 popular languages this project offers a downloadable dictionary in many formats for each language pair.
+* [wikdict-gen](https://github.com/karlb/wikdict-gen) ⭐ 66 | 🐛 5 | 🌐 Python | 📅 2026-11-29 - For 20 popular languages this project offers a downloadable dictionary in many formats for each language pair.
 
 ### Chatbots
 
@@ -43,20 +43,20 @@ A curated list of amazing projects that help you learn languages.
 
 These applications allow you to read texts with an integrated system to look up words, mark them as known, and track your progress.
 
-* [Lute](https://github.com/LuteOrg/lute-v3) ⭐ 1,628 | 🐛 226 | 🌐 Python | 📅 2026-09-05 - Learning Using Texts (Lute). A partial rewrite of lwt.
-* [lwt](https://github.com/HugoFara/lwt) ⭐ 254 | 🐛 0 | 🌐 PHP | 📅 2026-11-04 - A self-hosted version (requires a bit of effort to get running) with a long history.
+* [Lute](https://github.com/LuteOrg/lute-v3) ⭐ 1,629 | 🐛 226 | 🌐 Python | 📅 2026-09-05 - Learning Using Texts (Lute). A partial rewrite of lwt.
+* [lwt](https://github.com/HugoFara/lwt) ⭐ 255 | 🐛 0 | 🌐 PHP | 📅 2026-11-04 - A self-hosted version (requires a bit of effort to get running) with a long history.
 * [trunk](https://github.com/theiceshelf/trunk) ⭐ 98 | 🐛 1 | 🌐 Clojure | 📅 2022-10-13 - Very pretty UI, works pretty well (although the author says it's unstable) and supports 8 languages.
 
 ### Reader Programs or extensions
 
-* [KOReader](https://github.com/koreader/koreader) ⭐ 31,440 | 🐛 1,404 | 🌐 Lua | 📅 2026-11-29 - An open source ebook reader app that runs on many devices and has a lot of integrated dictionaries that can be downloaded with one click.
+* [KOReader](https://github.com/koreader/koreader) ⭐ 31,469 | 🐛 1,415 | 🌐 Lua | 📅 2026-11-30 - An open source ebook reader app that runs on many devices and has a lot of integrated dictionaries that can be downloaded with one click.
 * [WordDumb](https://github.com/xxyzz/WordDumb) ⭐ 547 | 🐛 2 | 🌐 Python | 📅 2026-11-16 - A program that edits ebooks so that simplified definitions are shown over complicated words. It also supports generating Kindle X-Ray.
 * [fluentcards](https://github.com/katspaugh/fluentcards) ⭐ 63 | 🐛 4 | 🌐 JavaScript | 📅 2024-02-11 - A website that allows you to turn your kindle lookups into Anki flashcards
 * [tachiyomi](https://github.com/tachiyomiorg/tachiyomi) - An manga reader that can fetch manga in many different languages.
 
 ### Anki (Flashcards)
 
-* [AnkiDroid](https://github.com/ankidroid/Anki-Android) ⭐ 12,364 | 🐛 722 | 🌐 Kotlin | 📅 2026-11-29 - The free Anki Android client for the most popular flashcard software - the [desktop version](https://apps.ankiweb.net/) is free as well.
+* [AnkiDroid](https://github.com/ankidroid/Anki-Android) ⭐ 12,365 | 🐛 727 | 🌐 Kotlin | 📅 2026-11-30 - The free Anki Android client for the most popular flashcard software - the [desktop version](https://apps.ankiweb.net/) is free as well.
 * [FSRS4Anki](https://github.com/open-spaced-repetition/fsrs4anki) ⭐ 4,154 | 🐛 8 | 🌐 Jupyter Notebook | 📅 2026-08-14 - An optimized spaced repetition algorithm that should minimize review time.
 * [vocabsieve](https://github.com/FreeLanguageTools/vocabsieve) ⭐ 551 | 🐛 32 | 🌐 Python | 📅 2025-08-15 - A program that allows to easily add sentences you read to Anki. Per flashcard the focus always lies on one word, with automatically fetched translations + pronunciation.
 * [vocage](https://github.com/proycon/vocage) ⚠️ Archived - A spaced repetition program in the terminal
@@ -65,7 +65,7 @@ These applications allow you to read texts with an integrated system to look up 
 
 ### Video Players (or extensions)
 
-* [mpvacious](https://github.com/Ajatt-Tools/mpvacious) ⭐ 907 | 🐛 10 | 🌐 Lua | 📅 2026-11-21 - Allows you to automatically create Anki flashcards out of the TV shows you are watching.
+* [mpvacious](https://github.com/Ajatt-Tools/mpvacious) ⭐ 907 | 🐛 11 | 🌐 Lua | 📅 2026-11-21 - Allows you to automatically create Anki flashcards out of the TV shows you are watching.
 * [voracious](https://github.com/rsimmons/voracious) ⭐ 372 | 🐛 43 | 🌐 JavaScript | 📅 2020-01-02 - A video player that has several features directed at language learning.
 * [subadub](https://github.com/rsimmons/subadub) ⭐ 146 | 🐛 7 | 🌐 Shell | 📅 2026-11-25 - An extension for Netflix that allows downloading SRT and makes them copyable (so that you can look up the words).
 * [Immersive](https://github.com/Ben-Kerman/immersive) ⭐ 92 | 🐛 5 | 🌐 Lua | 📅 2024-04-25 - A similar program to mpvacious.
@@ -77,12 +77,12 @@ These applications allow you to read texts with an integrated system to look up 
 
 ### Open Source Games (with a lot of text and translations)
 
-* [Cataclysm: Dark Days Ahead](https://github.com/CleverRaven/Cataclysm-DDA/tree/master) ⭐ 13,596 | 🐛 1,869 | 🌐 C++ | 📅 2026-11-29 - A zombie roguelike game with a huge amount of content.
-* [Unciv](https://github.com/yairm210/Unciv) ⭐ 11,676 | 🐛 154 | 🌐 Kotlin | 📅 2026-11-26 - Awesome strategy game (Civ 5 remake) with very low resource requirements and great desktop + mobile support.
-* [OpenTTD](https://github.com/OpenTTD/OpenTTD) ⭐ 8,540 | 🐛 396 | 🌐 C++ | 📅 2026-11-29 - A simulation game based upon Transport Tycoon Deluxe.
-* [Battle of Wesnoth](https://github.com/wesnoth/wesnoth) ⭐ 7,012 | 🐛 1,459 | 🌐 C++ | 📅 2026-11-29 - Turn based strategy game with a huge amount of content.
-* [Shattered Pixel Dungeon](https://github.com/00-Evan/shattered-pixel-dungeon) ⭐ 6,894 | 🐛 6 | 🌐 Java | 📅 2026-11-25 - Very polished roguelike with pixel graphics and desktop + mobile support.
-* [Widelands](https://github.com/widelands/widelands) ⭐ 3,137 | 🐛 575 | 🌐 C++ | 📅 2026-11-28 - A strategy game inspired by Settlers 2.
+* [Cataclysm: Dark Days Ahead](https://github.com/CleverRaven/Cataclysm-DDA/tree/master) ⭐ 13,598 | 🐛 1,878 | 🌐 C++ | 📅 2026-11-30 - A zombie roguelike game with a huge amount of content.
+* [Unciv](https://github.com/yairm210/Unciv) ⭐ 11,685 | 🐛 129 | 🌐 Kotlin | 📅 2026-11-30 - Awesome strategy game (Civ 5 remake) with very low resource requirements and great desktop + mobile support.
+* [OpenTTD](https://github.com/OpenTTD/OpenTTD) ⭐ 8,545 | 🐛 394 | 🌐 C++ | 📅 2026-11-30 - A simulation game based upon Transport Tycoon Deluxe.
+* [Battle of Wesnoth](https://github.com/wesnoth/wesnoth) ⭐ 7,014 | 🐛 1,459 | 🌐 C++ | 📅 2026-11-30 - Turn based strategy game with a huge amount of content.
+* [Shattered Pixel Dungeon](https://github.com/00-Evan/shattered-pixel-dungeon) ⭐ 6,905 | 🐛 7 | 🌐 Java | 📅 2026-11-25 - Very polished roguelike with pixel graphics and desktop + mobile support.
+* [Widelands](https://github.com/widelands/widelands) ⭐ 3,139 | 🐛 575 | 🌐 C++ | 📅 2026-11-30 - A strategy game inspired by Settlers 2.
 * [Pathos](https://github.com/callanh/pathos-official) ⭐ 215 | 🐛 1 | 🌐 C# | 📅 2026-11-21 - A roguelike game with desktop + mobile support inspired by Nethack.
 * [0 A.D.](https://play0ad.com/) - A strategy game inspired by Age Of Empires.
 * [Veloren](https://veloren.net/) - A voxel RPG inspired by Cube World and Minecraft.
@@ -94,19 +94,19 @@ These applications allow you to read texts with an integrated system to look up 
 ### Chrome Extensions
 
 * [word-discoverer](https://github.com/mechatroner/word-discoverer) ⚠️ Archived - An extension that highlights rare words in texts.
-* [pronounce](https://github.com/filipeisho/pronounce) ⭐ 173 | 🐛 6 | 🌐 JavaScript | 📅 2024-03-27 - An extension that correctly pronounces words.
+* [pronounce](https://github.com/filipeisho/pronounce) ⭐ 172 | 🐛 6 | 🌐 JavaScript | 📅 2024-03-27 - An extension that correctly pronounces words.
 
 ## Developer Resources
 
 ### Frequency Lists
 
-* [wordfreq](https://github.com/rspeer/wordfreq) ⭐ 1,777 | 🐛 12 | 🌐 Python | 📅 2025-01-04 - A great Python library that contains frequency data for 44 languages.
+* [wordfreq](https://github.com/rspeer/wordfreq) ⭐ 1,778 | 🐛 12 | 🌐 Python | 📅 2025-01-04 - A great Python library that contains frequency data for 44 languages.
 
 ### Dictionary Data
 
-* [The KOReader dictionary list](https://github.com/koreader/koreader/blob/master/frontend/ui/data/dictionaries.lua) ⭐ 31,440 | 🐛 1,404 | 🌐 Lua | 📅 2026-11-29 - Direct links to hundreds of free Stardict dictionaries.
+* [The KOReader dictionary list](https://github.com/koreader/koreader/blob/master/frontend/ui/data/dictionaries.lua) ⭐ 31,469 | 🐛 1,415 | 🌐 Lua | 📅 2026-11-30 - Direct links to hundreds of free Stardict dictionaries.
 * [pyglossary](https://github.com/ilius/pyglossary) ⭐ 2,720 | 🐛 4 | 🌐 Python | 📅 2026-11-20 - Amazing library for the creation and conversion of dictionaries in a huge amount of formats.
-* [wiktextract](https://github.com/tatuylonen/wiktextract) ⭐ 1,305 | 🐛 38 | 🌐 Python | 📅 2026-11-27 - A very high quality extracted JSON version of Wiktionary, with the English one containing over 8 million entries in 300+ languages with a huge amount of metadata. Supports currently 6 Wiktionaries, download the extracted data [here](https://kaikki.org/dictionary/rawdata.html).
+* [wiktextract](https://github.com/tatuylonen/wiktextract) ⭐ 1,304 | 🐛 35 | 🌐 Python | 📅 2026-11-30 - A very high quality extracted JSON version of Wiktionary, with the English one containing over 8 million entries in 300+ languages with a huge amount of metadata. Supports currently 6 Wiktionaries, download the extracted data [here](https://kaikki.org/dictionary/rawdata.html).
 * [Ultimate Dictionary API](https://github.com/Vuizur/ultimate-dictionary-api) ⭐ 13 | 🐛 0 | 🌐 Java | 📅 2024-03-07 - A free dictionary API that supports all languages.
 * [wordnet-as-a-service](https://github.com/jacopofar/wordnet-as-a-service) ⚠️ Archived - A REST interface for WordNet.
 * [dictcc-stardict](https://github.com/Linus789/dictcc-stardict) ⭐ 12 | 🐛 0 | 🌐 Python | 📅 2026-01-10 - Tool to convert the dict.cc dictionaries to stardict format.
@@ -114,40 +114,40 @@ These applications allow you to read texts with an integrated system to look up 
 
 ### Translation
 
-* [LibreTranslate](https://github.com/LibreTranslate/LibreTranslate) ⭐ 17,882 | 🐛 138 | 🌐 Python | 📅 2026-11-25
+* [LibreTranslate](https://github.com/LibreTranslate/LibreTranslate) ⭐ 17,892 | 🐛 137 | 🌐 Python | 📅 2026-11-25
 * [OpenNMT-py](https://github.com/OpenNMT/OpenNMT-py) ⭐ 7,023 | 🐛 23 | 🌐 Python | 📅 2025-10-14
-* [Argos-Translate](https://github.com/argosopentech/argos-translate) ⭐ 6,700 | 🐛 173 | 🌐 Python | 📅 2026-11-28
+* [Argos-Translate](https://github.com/argosopentech/argos-translate) ⭐ 6,701 | 🐛 181 | 🌐 Python | 📅 2026-11-28
 
 ### Text To Speech
 
-* [Coqui TTS](https://github.com/coqui-ai/TTS) ⭐ 46,288 | 🐛 3 | 🌐 Python | 📅 2024-08-16 - An entirely open source Python library running locally.
-* [edge-tts](https://github.com/rany2/edge-tts) ⭐ 12,673 | 🐛 0 | 🌐 Python | 📅 2026-11-29 - A Python library the uses the reverse engineered Text To Speech API of the Edge browser, producing extremely high quality output.
+* [Coqui TTS](https://github.com/coqui-ai/TTS) ⭐ 46,289 | 🐛 3 | 🌐 Python | 📅 2024-08-16 - An entirely open source Python library running locally.
+* [edge-tts](https://github.com/rany2/edge-tts) ⭐ 12,682 | 🐛 4 | 🌐 Python | 📅 2026-11-30 - A Python library the uses the reverse engineered Text To Speech API of the Edge browser, producing extremely high quality output.
 
 ### NLP
 
-* [spaCy](https://github.com/explosion/spaCy) ⭐ 34,097 | 🐛 278 | 🌐 Python | 📅 2026-11-21 - A great library that can do everything: tokenization, lemmatization, named entity recognition, and much more.
+* [spaCy](https://github.com/explosion/spaCy) ⭐ 34,101 | 🐛 280 | 🌐 Python | 📅 2026-11-21 - A great library that can do everything: tokenization, lemmatization, named entity recognition, and much more.
 
 ### Speech To Text
 
-* [Whisper](https://github.com/openai/whisper) ⭐ 113,739 | 🐛 190 | 🌐 Python | 📅 2026-08-31 - OpenAI's amazing project that delivers extremely good results (except for low-resource languages).
-* [whisper.cpp](https://github.com/ggerganov/whisper.cpp) ⭐ 55,661 | 🐛 371 | 🌐 C++ | 📅 2026-11-26 - A version of Whisper that runs much faster on the CPU, it even supports browser through WASM.
+* [Whisper](https://github.com/openai/whisper) ⭐ 113,854 | 🐛 190 | 🌐 Python | 📅 2026-08-31 - OpenAI's amazing project that delivers extremely good results (except for low-resource languages).
+* [whisper.cpp](https://github.com/ggerganov/whisper.cpp) ⭐ 55,711 | 🐛 372 | 🌐 C++ | 📅 2026-11-30 - A version of Whisper that runs much faster on the CPU, it even supports browser through WASM.
 
 ### Image generation
 
 You need illustrations for your project? Look no further.
 
-* [AUTOMATIC1111's webui](https://github.com/AUTOMATIC1111/stable-diffusion-webui) ⭐ 165,416 | 🐛 2,511 | 🌐 Python | 📅 2026-03-02 - This is what you should install if you want to use Stable Diffusion locally.
-* [Stable diffusion](https://github.com/CompVis/stable-diffusion) ⭐ 73,616 | 🐛 619 | 🌐 Jupyter Notebook | 📅 2024-06-18 - An amazing open source generator that made huge waves on its release.
+* [AUTOMATIC1111's webui](https://github.com/AUTOMATIC1111/stable-diffusion-webui) ⭐ 165,414 | 🐛 2,511 | 🌐 Python | 📅 2026-03-02 - This is what you should install if you want to use Stable Diffusion locally.
+* [Stable diffusion](https://github.com/CompVis/stable-diffusion) ⭐ 73,613 | 🐛 619 | 🌐 Jupyter Notebook | 📅 2024-06-18 - An amazing open source generator that made huge waves on its release.
 * [Camenduru's notebooks](https://github.com/camenduru/stable-diffusion-webui-colab) ⭐ 15,879 | 🐛 37 | 🌐 Jupyter Notebook | 📅 2025-12-16 - A simple one click way to use Stable Diffusion on Google Colab (if you don't have a good graphics card).
-* [civitai](https://github.com/civitai/civitai) ⭐ 7,336 | 🐛 157 | 🌐 TypeScript | 📅 2026-11-29 - A website that contains all kinds of models, optimized for different aesthetics.
+* [civitai](https://github.com/civitai/civitai) ⭐ 7,334 | 🐛 134 | 🌐 TypeScript | 📅 2026-11-30 - A website that contains all kinds of models, optimized for different aesthetics.
 
 ### Other Great Projects
 
-* [WantWords](https://github.com/thunlp/WantWords) ⭐ 7,086 | 🐛 29 | 🌐 JavaScript | 📅 2022-02-23 - A reverse dictionary that can find words based on the definitions you type (and works surprisingly well).
+* [WantWords](https://github.com/thunlp/WantWords) ⭐ 7,087 | 🐛 29 | 🌐 JavaScript | 📅 2022-02-23 - A reverse dictionary that can find words based on the definitions you type (and works surprisingly well).
 
 ## Useful Resources
 
-* [Low resource languages](https://github.com/RichardLitt/low-resource-languages) ⭐ 462 | 🐛 1 | 🌐 TeX | 📅 2026-11-29 - A Github repo containing many links to projects about low resource languages
+* [Low resource languages](https://github.com/RichardLitt/low-resource-languages) ⭐ 462 | 🐛 3 | 🌐 TeX | 📅 2026-11-29 - A Github repo containing many links to projects about low resource languages
 * [Language-learning](https://github.com/tigertv/language-learning) ⭐ 135 | 🐛 5 | 📅 2023-03-03 - A Github repo with many links to language learning resources
 * [Free Language Tools Wiki](https://wiki.freelanguagetools.org/quickstart) - Has a lot of useful tips and links, written by the vocabsieve maintainer.
 
@@ -157,4 +157,4 @@ If you have ideas about what to add or see some description that is inaccurate o
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
